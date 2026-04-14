@@ -23,8 +23,11 @@ class Goyoon(Student):
         super().__init__(name,age, number, birth)
         self.thing = thing
     def do_thing(self):
-        print(f"애기랑 {self.thing}할 사람 구함 >.<")
+        print(f"애기랑 {self.thing}할 사람 구해염 (つ≧▽≦)つ")
+    def cute_goyoon(self):
+        print("뀨?>.<")
 고윤_선배 = Goyoon("고윤", 18, 20601, "0802", "롤체")
 고윤_선배.introduce()
 고윤_선배.school()
 고윤_선배.do_thing()
+고윤_선배.cute_goyoon()
