@@ -1,11 +1,14 @@
 import datetime
 class Student:
     def __init__(self, name, age, number, birth):
-        self.name = name
-        self.age = age
-        self.number = number
-        self.birth = birth
+        if(type(age) == int and type(number) == int):
+            self.name = name
+            self.age = age
+            self.number = number
+            self.birth = birth
 
+        else:
+            print("입력이 잘못되엇습니다. 나이와 학번이 정수가 맞는지 확인해주세요!")
     def introduce(self):
         print(f"응애 난 애기 {self.name}, {self.age}짤. 선린인고 {self.number}이고 생일은 {self.birth}지ㅎ.")
     def school(self):
